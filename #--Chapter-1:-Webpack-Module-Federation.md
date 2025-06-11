@@ -1,5 +1,3 @@
-# Chapter 1: Webpack Module Federation
-
 Welcome to the `mfe-project` tutorial! In this first chapter, we're going to dive into the foundational technology that makes everything in our project possible: **Webpack Module Federation**.
 
 Think of building a really large website or web application, like a big online store. Traditionally, you might build this as one giant application. This works fine for smaller projects, but as it grows, it becomes harder to manage. Different teams might work on different parts (like the products page, the checkout, the user profile), but they all have to coordinate closely because they're working on the *same* codebase. Updates to one part could accidentally break another part.
