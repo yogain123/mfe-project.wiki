@@ -8,8 +8,6 @@ The **Shell** application acts as the *host*, loading and integrating different 
 loading each other at *runtime* instead of build time.
 
 
-**Source Repository:** [None](None)
-
 ```mermaid
 flowchart TD
     A0["Micro Frontend (MFE)
